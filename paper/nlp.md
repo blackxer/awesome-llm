@@ -364,6 +364,7 @@ https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models
 - [ ] [Qwen2-Audio Technical Report](https://arxiv.org/abs/2407.10759) — 2024
 - [ ] [Qwen-Audio: Advancing Universal Audio Understanding via Unified Large-Scale Audio-Language Models](https://arxiv.org/abs/2311.07919) — 2023
 - [ ] [Kimi-Audio Technical Report](https://arxiv.org/abs/2504.18425)【2025】
+- [ ] [Dolphin-CN-Dialect: Where Chinese Dialects Matter](https://arxiv.org/abs/2605.08961) 2026
 - [ ] [Dolphin: A Large-Scale Automatic Speech Recognition Model for Eastern Languages](https://arxiv.org/abs/2503.20212)【2025】
 
 ## 4.3. 语音合成
