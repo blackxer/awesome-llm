@@ -328,19 +328,31 @@ https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models
 - [ ] [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](https://arxiv.org/abs/2501.09136) 2025
 
 ## 3.3. Recursive Self-Improvement(RSI)
+- [ ] [Agentic Harness Engineering Beta (AHE-Beta)](https://arxiv.org/abs/2611.24924) 2026-11
+- [ ] [HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses](https://arxiv.org/abs/2610.32813) 2026-10
+- [ ] [Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224) 2026-10-09
+- [ ] [ReHarness: Recurrent Harness for Agentic Continual Learning](https://arxiv.org/abs/2610.12668) 2026-10-08
+- [ ] [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972) 2026-09-21（v3 2026-10-04）
+- [ ] [EvoSafeHarness: Evolving Model- and Domain-Specific Harnesses for Securing Agents](https://arxiv.org/abs/2609.05903) 2026-09-05（v2 2026-10-14）
+- [ ] [RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments](https://arxiv.org/abs/2609.15364) — 2026
+- [ ] [SkillAdam: Stable and Efficient Skill Evolution for Agents](https://arxiv.org/abs/2609.08944) — 2026
+- [ ] [TRACE: A Self-Evolving Skill Bank for Consistent, Limit-Aware LLM Agents](https://arxiv.org/abs/2608.22793) — 2026
+- [ ] [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) 2026-07
+- [ ] [OpenSkill: Open-World Self-Evolution for LLM Agents](https://arxiv.org/abs/2606.06741) 2026-06
+- [ ] [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](https://arxiv.org/abs/2605.23904) — 2026
+- [ ] [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) 2026-05（ar5iv 页面，编号推断为 2026-05）
+- [ ] [Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850) 2026-04-28
 - [ ] [Tool-R0: Self-Evolving LLM Agents for Tool-Learning from Zero Data](https://arxiv.org/abs/2602.21320) — 2026（EMNLP Findings）
+- [ ] [SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning](https://arxiv.org/abs/2602.08234) — 2026
 - [ ] [RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents](https://arxiv.org/abs/2611.01736) — 2026
 - [ ] [Recursa: Toward Recursively Self-Improving Foundation Model Systems](https://huggingface.co/papers/2611.04035) — 2026
-- [ ] [RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments](https://arxiv.org/abs/2609.15364) — 2026
-- [ ] [SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning](https://arxiv.org/abs/2602.08234) — 2026
-- [ ] [TRACE: A Self-Evolving Skill Bank for Consistent, Limit-Aware LLM Agents](https://arxiv.org/abs/2608.22793) — 2026
-- [ ] [SkillAdam: Stable and Efficient Skill Evolution for Agents](https://arxiv.org/abs/2609.08944) — 2026
-- [ ] [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](https://arxiv.org/abs/2605.23904) — 2026
+- [ ] [ACE: Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618) 2025-10-06（v3 2026-03-29）
+- [ ] [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) 2025-07-25
 - [ ] [EvoAgentX: An Automated Framework for Evolving Agentic Workflows](https://arxiv.org/abs/2507.03616) — 2025
-- [ ] [A Contextual Generalization of Propositional Logic with Algorithmic Consequences](https://arxiv.org/abs/2510.04618) — 2025
-- [ ] [Large Language Models as Optimizers](https://arxiv.org/abs/2309.03409) — 2024
-- [ ] [Agent Workflow Memory](https://arxiv.org/abs/2409.07429) — 2024
-- [ ] [Large Language Models Are Human-Level Prompt Engineers](https://arxiv.org/abs/2211.01910) — 2023
+- [ ] [A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence](https://arxiv.org/abs/2507.21046) 2025-07
+- [ ] [AWM: Agent Workflow Memory](https://arxiv.org/abs/2409.07429) — 2024
+- [ ] [OPRO: Large Language Models as Optimizers](https://arxiv.org/abs/2309.03409) 2023-09
+- [ ] [APE: Large Language Models Are Human-Level Prompt Engineers](https://arxiv.org/abs/2211.01910) — 2023
 
 
 # 4. 垂直领域
