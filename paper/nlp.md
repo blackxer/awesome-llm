@@ -295,6 +295,7 @@ https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models
 
 # 3. 应用
 ## 3.1. Agent
+- [ ] [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) 2026-12
 - [ ] [AgentEvolver: Towards Efficient Self-Evolving Agent System](https://arxiv.org/abs/2511.10395) 2025
 - [ ] [Scaling Agent Learning via Experience Synthesis](https://arxiv.org/abs/2511.03773) 2025
 - [ ] [Agent Learning via Early Experience](https://arxiv.org/abs/2510.08558) 2025
